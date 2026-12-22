@@ -1,0 +1,7 @@
+repository = "https://github.com/kingxf/AvaloniaOpenIDEA"
+suggest = ["App.axaml"]
+
+[[versions]]
+version = "0.1.8"
+package = "https://github.com/kingxf/AvaloniaOpenIDEA/releases/download/v0.1.8/kingxf.avalonia-0.1.8.oiplugin"
+sha256 = "59462f2db7aaede5dc08e76a681965bd9b6f54181c0c2bee4f2342147868244d"
