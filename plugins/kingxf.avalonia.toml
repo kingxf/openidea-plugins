@@ -15,3 +15,8 @@ sha256 = "d0041a6469b41b441f41d45b3656ed44c0d6394924ff1295dbffee95ef574a53"
 version = "0.1.10"
 package = "https://github.com/kingxf/AvaloniaOpenIDEA/releases/download/v0.1.10/kingxf.avalonia-0.1.10.oiplugin"
 sha256 = "fbb388108d0405ba5c25b4215a890ea0cb9184c10e713a9433a313c9186f1193"
+
+[[versions]]
+version = "0.1.24"
+package = "https://github.com/kingxf/AvaloniaOpenIDEA/releases/download/v0.1.24/kingxf.avalonia-0.1.24.oiplugin"
+sha256 = "0f50f34a4a081a1d830ad1a51aee928b89be5115e433b51400ca3e4dd1b62698"
